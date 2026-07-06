@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Public Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Fraunces", Georgia, Cambria, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-blue: #0B7BAE;
+  --color-brand-blue-dark: #0A5D85;
+  --color-brand-gold: #C98A4B;
+  --color-brand-ink: #1A1A18;
+  --color-brand-bg: #F7F6F2;
+  --color-brand-surface: #FFFFFF;
+  --color-brand-border: #E4E0D6;
+  --color-brand-muted: #6B6A63;
+  --color-brand-success: #2F6F5E;
+  --color-brand-pending: #B8752E;
+  --color-brand-error: #A3372E;
+}
+
+.dark {
+  --color-brand-blue: #3FB9F5;
+  --color-brand-blue-dark: #0B7BAE;
+  --color-brand-gold: #E5A93C;
+  --color-brand-ink: #F7F6F2;
+  --color-brand-bg: #1A1A18;
+  --color-brand-surface: #262624;
+  --color-brand-border: #3A3A37;
+  --color-brand-muted: #A19F95;
+  --color-brand-success: #4EAD94;
+  --color-brand-pending: #E09E53;
+  --color-brand-error: #F26154;
+}
+
+/* Custom styles to match the institutional gravitas of the design system */
+h1, h2, h3, .font-serif-heading {
+  font-family: var(--font-serif);
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.font-mono-data {
+  font-family: var(--font-mono);
+}
+
+/* Scrollbars and premium table headers */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F6F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #C98A4B;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0B7BAE;
+}
